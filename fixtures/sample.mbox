@@ -1,0 +1,182 @@
+From sample@example.com Tue Sep 15 09:00:00 2026
+From: billing@northwind.example
+To: you@example.com
+Subject: September invoice
+Date: Tue, 01 Sep 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="dioveo-sample-0"
+
+--dioveo-sample-0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Fictional sample email for the Dioveo attachment extractor. No real customer =
+data.
+
+--dioveo-sample-0
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-2026-09.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUg
+ODQyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAw
+IFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNl
+Rm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTE1ID4+CnN0cmVh
+bQpCVCAvRjEgMTggVGYgNTAgNzMwIFRkIChOb3J0aHdpbmQgLSBFVVIgMTI1LjAwKSBUaiAwIC0z
+MiBUZCAvRjEgMTEgVGYgKEZpY3Rpb25hbCBzYW1wbGUuIE5vdCBhIHJlYWwgaW52b2ljZS4pIFRq
+IEVUCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAw
+MDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAw
+MDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9S
+b290IDEgMCBSID4+CnN0YXJ0eHJlZgo0NzcKJSVFT0YK
+
+--dioveo-sample-0
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="signature.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkA
+AAAASUVORK5CYII=
+
+--dioveo-sample-0--
+
+
+From sample@example.com Tue Sep 15 09:00:00 2026
+From: billing@northwind.example
+To: you@example.com
+Subject: Invoice reminder (same attachment)
+Date: Tue, 08 Sep 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="dioveo-sample-1"
+
+--dioveo-sample-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Fictional sample email for the Dioveo attachment extractor. No real customer =
+data.
+
+--dioveo-sample-1
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-reminder.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUg
+ODQyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAw
+IFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNl
+Rm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTE1ID4+CnN0cmVh
+bQpCVCAvRjEgMTggVGYgNTAgNzMwIFRkIChOb3J0aHdpbmQgLSBFVVIgMTI1LjAwKSBUaiAwIC0z
+MiBUZCAvRjEgMTEgVGYgKEZpY3Rpb25hbCBzYW1wbGUuIE5vdCBhIHJlYWwgaW52b2ljZS4pIFRq
+IEVUCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAw
+MDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAw
+MDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9S
+b290IDEgMCBSID4+CnN0YXJ0eHJlZgo0NzcKJSVFT0YK
+
+--dioveo-sample-1--
+
+
+From sample@example.com Tue Sep 15 09:00:00 2026
+From: travel@example.com
+To: you@example.com
+Subject: Summer holiday photo
+Date: Sat, 15 Aug 2026 14:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="dioveo-sample-2"
+
+--dioveo-sample-2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Fictional sample email for the Dioveo attachment extractor. No real customer =
+data.
+
+--dioveo-sample-2
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="holiday.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAIAAAAuKetIAAAAZElEQVR4nO3PUQkAIBTAwJfKqiax
+nyH8OITBAtxmnf11wwUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSg
+BQ1oQQNa0IAWNKAFDWhBA1rQgBY8dgEHzxkP6ovg/QAAAABJRU5ErkJggg==
+
+--dioveo-sample-2--
+
+
+From sample@example.com Tue Sep 15 09:00:00 2026
+From: billing@contoso.example
+To: you@example.com
+Subject: August invoice
+Date: Mon, 31 Aug 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="dioveo-sample-3"
+
+--dioveo-sample-3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Fictional sample email for the Dioveo attachment extractor. No real customer =
+data.
+
+--dioveo-sample-3
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-2026-08.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUg
+ODQyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiA+PiA+PiAvQ29udGVudHMgNSAw
+IFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNl
+Rm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago1IDAgb2JqCjw8IC9MZW5ndGggMTEyID4+CnN0cmVh
+bQpCVCAvRjEgMTggVGYgNTAgNzMwIFRkIChDb250b3NvIC0gVVNEIDgwLjAwKSBUaiAwIC0zMiBU
+ZCAvRjEgMTEgVGYgKEZpY3Rpb25hbCBzYW1wbGUuIE5vdCBhIHJlYWwgaW52b2ljZS4pIFRqIEVU
+CmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5
+IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAw
+MjQxIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290
+IDEgMCBSID4+CnN0YXJ0eHJlZgo0NzQKJSVFT0YK
+
+--dioveo-sample-3--
+
+
+From sample@example.com Tue Sep 15 09:00:00 2026
+From: team@example.com
+To: you@example.com
+Subject: Project handover
+Date: Mon, 14 Sep 2026 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="dioveo-sample-4"
+
+--dioveo-sample-4
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Fictional sample email for the Dioveo attachment extractor. No real customer =
+data.
+
+--dioveo-sample-4
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="project-notes.txt"
+MIME-Version: 1.0
+
+U2FtcGxlIHByb2plY3Qgbm90ZXMKUmV2aWV3IHRoZSBTZXB0ZW1iZXIgaGFuZG92ZXIuCg==
+
+--dioveo-sample-4
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="expenses.csv"
+MIME-Version: 1.0
+
+SXRlbSxBbW91bnQsQ3VycmVuY3kKU3RhdGlvbmVyeSwxMi41MCxFVVIK
+
+--dioveo-sample-4--
+
+
