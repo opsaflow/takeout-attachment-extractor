@@ -1,0 +1,2 @@
+# Preserve MIME bytes and CRLF fixtures across platforms.
+*.mbox binary
