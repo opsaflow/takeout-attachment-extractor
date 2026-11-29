@@ -5,9 +5,23 @@
   "type": "module",
   "description": "Local Google Takeout MBOX attachment extraction with filters, SHA-256 deduplication and streaming ZIP export.",
   "license": "MIT",
-  "engines": { "node": ">=22" },
-  "exports": { ".": "./src/index.js", "./export": "./src/export.js", "./worker": "./src/worker.js" },
-  "scripts": { "test": "node --test test/*.test.js", "dev": "vite --host 127.0.0.1" },
-  "dependencies": { "postal-mime": "3.0.0", "@zip.js/zip.js": "^2.15.0" },
-  "devDependencies": { "vite": "^5.4.19" }
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./export": "./src/export.js",
+    "./worker": "./src/worker.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "vite --host 127.0.0.1"
+  },
+  "dependencies": {
+    "postal-mime": "4.0.8",
+    "@zip.js/zip.js": "^2.15.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.4"
+  }
 }
