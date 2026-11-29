@@ -66,12 +66,12 @@ function validateBase64(raw) {
   if (count % 4 !== 0) throw new Error('truncated-base64')
 }
 
-// postal-mime 3.0.0 normalizes raw/QP line endings and calendar attachments.
-// Track the original payload ranges while its MIME/header parser runs, then
-// restore attachment bytes before returning. Pin that version: this adapter
-// deliberately uses its node tree and is covered by binary/encoding fixtures.
+// postal-mime 4.0.8 normalizes calendar attachments and accepts lax base64.
+// Track original payload ranges while its MIME/header parser runs, then validate
+// and restore attachment bytes after parse. Pin that version: this adapter uses
+// its node tree and is covered by binary, encoding and truncated-message fixtures.
 export class ArchiveMime extends PostalMime {
-  async processLine(line, isFinal) {
+  async processLine(line, lineBreak, isFinal) {
     let marker
     if (line[0] === 45 && line[1] === 45) {
       for (const boundary of [...this.boundaries].reverse()) {
@@ -100,10 +100,11 @@ export class ArchiveMime extends PostalMime {
       node.archiveStart ??= line.byteOffset
       node.archiveEnd = this.readPos
     }
-    return super.processLine(line, isFinal)
+    return super.processLine(line, lineBreak, isFinal)
   }
 
-  async processNodeTree() {
+  async parse(input) {
+    const mail = await super.parse(input)
     const payloads = []
     const visit = (node) => {
       if (node.contentType.multipart) {
@@ -113,7 +114,7 @@ export class ArchiveMime extends PostalMime {
           node.archiveStart === undefined
             ? new Uint8Array()
             : this.av.subarray(node.archiveStart, node.archiveEnd)
-        const encoding = node.contentTransferEncoding.value.toLowerCase()
+        const encoding = node.contentTransferEncoding.encoding
         let payload
         if (encoding === 'base64') {
           validateBase64(raw)
@@ -128,11 +129,11 @@ export class ArchiveMime extends PostalMime {
       node.childNodes.forEach(visit)
     }
     visit(this.root)
-    await super.processNodeTree()
     if (payloads.length !== this.attachments.length)
       throw new Error('attachment-mapping-failed')
     this.attachments.forEach((attachment, index) => {
       attachment.content = payloads[index]
     })
+    return mail
   }
 }
